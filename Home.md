@@ -7,10 +7,10 @@ We have a presentation from the London Based Startup ‘Right Mash’ coming in 
 
 IoT Meetup July  3rd
 
-*Part 1 (First hour)*
+**Part 1 (First hour)**
 This month we have a guest speaker from Right Mash ( https://rightmash.com/ ). Right Mash are a startup based in London with a view to making the usage of consumables measurable and provide clever analytics with IoT devices to do this. This talk will appeal to senior managers, decision makers and thought leaders.
 
-*Part 2* will be our ongoing projects. The rest of the evening we will be working on WiFi connectivity for the boards.
+**Part 2** will be our ongoing projects. The rest of the evening we will be working on WiFi connectivity for the boards.
 
 I’d like to encourage practitioners to bring their own laptops – this workshop is all about ‘doing’ and ‘experimenting’. If you don’t have one reply to me and I can help sort a temporary one.
 I’m looking for a helper to assist in taking down the equipment – please respond if you can help! We now have a lot of boxes!  
