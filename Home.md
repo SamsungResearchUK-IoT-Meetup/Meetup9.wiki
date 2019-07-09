@@ -13,7 +13,7 @@ This month we have a guest speaker from Right Mash ( https://rightmash.com/ ). R
 **Part 2** will be our ongoing projects. The rest of the evening we will be working on WiFi connectivity for the boards.
 
 I’d like to encourage practitioners to bring their own laptops – this workshop is all about ‘doing’ and ‘experimenting’. If you don’t have one reply to me and I can help sort a temporary one.
-I’m looking for a helper to assist in taking down the equipment – please respond if you can help! We now have a lot of boxes!  
+I’m looking for a helper to assist in taking down the equipment – please respond if you can help! We now have a lot of boxes!
  
 # Part one (4:00 – 5:30)
 This is all about [Right Mash](https://rightmash.com/).
